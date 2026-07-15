@@ -1,14 +1,16 @@
 from cal_func import add, subtract,divide
 from calc_multiply import multiply
+from area_of_rectangle import area_of_rectangle
 def main():
     print("""Select the function from the given options:
     1. Add
     2. Subtract
     3. Multiply
     4. Divide
+    5. Calculate Area of Rectangle
  
     """)
-    choice = input("Enter your choice (1/2/3/4): ")
+    choice = input("Enter your choice (1/2/3/4/5): ")
  
     if choice == "1":
         a = float(input("Enter the first number: "))
@@ -29,6 +31,10 @@ def main():
             print(f"The result is: {divide(a, b)}")
         except ValueError as e:
             print(f"Error: {e}")
+    elif choice == "5":
+        length = float(input("Enter the length of the rectangle: "))
+        width = float(input("Enter the width of the rectangle: "))
+        print(f"The area of the rectangle is: {area_of_rectangle(length, width)}")
     else:
         print("Invalid choice.")
  
